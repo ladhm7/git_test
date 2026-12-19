@@ -1,0 +1,19 @@
+pwd     :present working directory
+cd      :change directory
+./ is the current directory and ../ is the parent directory
+/ is the root directory
+ls      :list items in current directory
+        (pass the file's name in argument to check if it's present)
+use "command --help" to know options available for the command
+touch   :create new file
+mkdir   :create new directory
+mv      :move file or directory
+        (can also have the effect of renaming the file or directory)
+cp      :copy file or directory
+        (use -r or --recursive option to copy the directory and all its contents)
+cp can be given multiple arguments to copy multiple files to the last argument which must be a directory in this case
+rm      :remove file or directory
+        (use -r for directory)
+wildcards can be used to access multiple files at once, they can be used in combination with each other
+* represents zero or more other characters
+? represents exactly one character
